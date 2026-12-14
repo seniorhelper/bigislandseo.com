@@ -6,7 +6,7 @@
 
 - Name: Big Island SEO (also: Hawaii SEO, Eye To Ad Media Hawaii)
 - Operated by: Eye To Ad Media (https://eyetoad.com), established 2012; parent organization in structured data
-- Physical address: none published; clients are served remotely from Denver and Hawaii Island (areaServed in schema: Hawaii Island, Honolulu/Oahu, Maui, Kauai, Molokai, Lanai)
+- Physical address: none published; headquartered in Denver, serving businesses across Hawaii (areaServed in schema: Hawaii Island, Honolulu/Oahu, Maui, Kauai, Molokai, Lanai)
 - Founder and CEO: Zachary Tye Wennstedt (https://www.zacharytyewennstedt.com)
 - Website: https://bigislandseo.com/
 - Phone (toll-free): 1-800-481-8638
@@ -544,5 +544,7 @@ FULL AUDIT: geo-grid by town, comparison with the three businesses holding the p
 ### Blog
 - https://bigislandseo.com/blog/how-to-choose-a-hawaii-seo-company/ — twelve vetting questions, account ownership checklist, agency scorecard
 - https://bigislandseo.com/blog/hawaii-okina-seo/ — ʻokina (U+02BB) and kahakō guidance for SEO, structured data alternateName, place-name checker
+- https://bigislandseo.com/blog/ai-mode-hawaii-tour-activity-companies/ — (2026-12-14) AI Mode, ChatGPT travel apps and booking bots for Hawaii tour and activity operators: Pew click-through data, trust surveys, Google Things to do, Viator pricing terms, agent-ready checklist, Hawaii Island DBEDT figures
+- https://bigislandseo.com/blog/big-island-vacation-rental-direct-bookings/ — (2026-12-14) Big Island rental owners: shorter stays (6.46 days, down 14.1%), Hawaii County registration (Ordinance 25-50), five area markets, direct-booking toolkit, 90-day plan
 - https://bigislandseo.com/blog/hawaii-marketing-calendar/ — month-by-month plan for resident and visitor businesses around Hawaii events and seasons
 - https://bigislandseo.com/blog/hawaii-service-area-pages/ — (2026-10-09) how to build island and town pages without doorway pages: what to include, what to skip, how to link them; the island pages on this site follow it
